@@ -20,6 +20,6 @@ Taipei, Taiwan
 
 
 ### YOU
-  * see [job ad](https://eggerneuro.github.io/join)
+  * Interested in joining? Please see [here](https://eggerneuro.github.io/join) for open positions.
 
 > The lab is committed to promote diversity and inclusive environment!
