@@ -1,0 +1,492 @@
+% Latex CV Template for COS Northeastern University Faculty
+% Author: Zoe Kearney
+
+% Formatting: https://www.overleaf.com/latex/templates/coles-resume-template/qhpynjcvjpcj
+
+% Follows: Template Dossier Documents, Office of the Provost, Northeastern; July 1, 2025 version (https://provost.northeastern.edu/faculty-affairs/). 
+
+%Disclaimer: This template is intended to complement Northeastern University’s dossier guidelines for tenure and promotion cases, as well as discipline-specific CV standards.
+
+% License: LaTeX Project Public License 1.3c
+%------------------------
+
+% Document class and font size
+\documentclass[a4paper,9pt]{extarticle}
+
+% Packages
+\usepackage[utf8]{inputenc} % For input encoding
+\usepackage{geometry} % For page margins
+\geometry{a4paper, margin=1in} % Set paper size and margins
+\usepackage{titlesec} % For section title formatting
+\usepackage{enumitem} % For itemized list formatting
+\usepackage{lipsum} % For filler text
+\usepackage{changepage} %For Indenting
+\usepackage{hyperref} % For hyperlinks
+\usepackage{comment} % For comments
+\usepackage{url}
+
+\newenvironment{cvpublications}
+  {\begin{enumerate}[label={[\arabic*]}, leftmargin=2em, itemsep=0.6em, parsep=0pt]}
+  {\end{enumerate}}
+
+% --- CHINESE CHARACTER SUPPORT (Required for Texmaker + XeLaTeX) ---
+\usepackage{xeCJK} 
+% Checks for Linux font, then Mac font, then falls back to Windows font natively.
+\IfFontExistsTF{Noto Sans CJK TC}{
+    \setCJKmainfont[AutoFakeBold=true]{Noto Sans CJK TC} % Modern Linux (Ubuntu/Debian)
+}{
+    \IfFontExistsTF{PingFang TC}{
+        \setCJKmainfont[AutoFakeBold=true]{PingFang TC} % macOS default
+    }{
+        \setCJKmainfont[AutoFakeBold=true]{Microsoft JhengHei} % Windows default fallback
+    }
+}
+
+% UNCOMMENT NEXT LINE TO HIDE MASTER-ONLY CONTENT FOR THE STREAMLINED VERSION
+%\includecomment{masteronly}
+\excludecomment{masteronly} 
+
+% ==========================================
+% AUTHOR LIST CONTROLLER (Choose one):
+% ==========================================
+%\newcommand{\toggleauthors}[2]{#1}  % <-- Shows FULL list (Master CV)
+\newcommand{\toggleauthors}[2]{#2} % <-- Shows TRUNCATED list (Streamlined CV)
+
+% Formatting
+\setlist{noitemsep} % Removes item separation
+\titleformat{\section}{\large\bfseries}{\thesection}{1em}{}[\titlerule] % Section title format
+\titlespacing*{\section}{0pt}{\baselineskip}{\baselineskip} % Section title spacing
+\newenvironment{subs} %Indenting
+  {\adjustwidth{2em}{0pt}}
+  {\endadjustwidth}
+
+%-------------------------------------------------------------------------------
+%-------------------------------------------------------------------------------
+% Begin document
+\begin{document}
+
+% Disable page numbers
+\pagestyle{empty}
+
+% Header
+\begin{center}
+    \textbf{\Large Seth W. Egger }\\[3pt] % Name
+    \href{mailto:egger.neuro@gmail.com}{egger.neuro@gmail.com} \\% Contact info
+    No. 250, Wuxing St., Xinyi Dist., Taipei 110, Taiwan
+\end{center}
+
+%------------------------
+% Education and Employment Section
+\section*{EDUCATION}
+    \noindent
+    \newline
+    \textbf{Ph.D. Neuroscience} (2013)\\
+    University of California, Davis \\ 
+    Neuroscience Graduate Group \\
+    Advisor: Kenneth H. Britton \\
+    Thesis title: Development and characterization of a macaque model of navigation behavior \\
+
+    \noindent
+    \textbf{B.S. Psychology, Minor Biological Sciences} (2005)\\
+    University of California, Davis \\ 
+    
+
+%------------------------
+% Positions Section
+\section*{ACADEMIC POSITIONS}
+    \noindent
+    \textbf{Yushan Young Fellow} (2026 -- present)\\
+    Ministry of Education \\ 
+    Taiwan \\
+
+    \noindent
+    \textbf{Assistant Professor} (2026 -- present)\\
+    Taipei Medical University \\ 
+    Graduate Institute of Medical Sciences \\
+
+    \noindent
+    \textbf{Sensior Research Associate} (2019--2025)\\
+    Duke University Medical School \\ 
+    Neurobiology \\
+    Lisberger lab \\
+
+    \noindent
+    \textbf{Postdoctoral Associate} (2013--2019)\\
+    Massachusetts Institute of Technology \\ 
+    McGovern Institute for Brain Sciences \\
+    Jazayeri Lab \\
+
+\begin{masteronly}
+    \noindent
+    \textbf{Predoctoral Fellow} (2006--2013)\\
+    University of California, Davis \\ 
+    Center for Neuroscience \\
+    Britten Lab \\
+\end{masteronly}
+%------------------------
+% Publications Section
+\section*{PUBLICATIONS}
+* Equal contributions
+    \subsection*{Reviewed Articles}
+    \begin{cvpublications}
+    \item \underline{Egger, S.W.} and Lisberger, S.G. (2022). “Neural structure of a sensory decoder for motor control.” Nature Communications 13, 1829. \url{https://doi.org/10.1038/s41467-022-29457-4} 
+    
+    \item Tremblay, S., Acker, L., Afraz, A.,
+    \toggleauthors{
+     Albaugh, D.L., Amita, H., Andrei, A.R., Angelucci, A., Aschner, A., Balin, P.F., Caiola, M.J., Calcedo, R., Cavanaugh, J., Chen, Y., Chen, S., Chernov, M.M., Clark, A.M., Debes, S.R., Deisseroth, K., Desimone, R., Dragoi, V., \underline{Egger, S.W.}, Eldridge, M., El-Nahal, H.G., Fabbrini, F., Federer, F., Fetsch, C.R., Fortuna, M.G., Friedman, R.M., Fujii, N., Gail, A., Galvan, A., Ghosh, S., Gieselmann, M.A., Gulli, R.A., Hikosaka, O., Hosseini, E.A., Hu, X., Hüer, J., Inoue, K., Janz, R., Jazayeri, M., Jiang, R., Ju, N., Kar, K., Klien, C., Kohn, A., Komatsu, M., Maeda, K., Martinez-Trujillo, J.C., Matsumoto, M., Maunsell, J.H.R., Mendoza-Halliday, D., Monosov, I.E., Muers, R.S., Nurminen, L., Ortiz-Rios, M., O’Shea, D.J., Palfi, S., Petkov, C.I., Pojoga, S., Rajalingham, R., Ramakrishnan, C., Remington, E.D., Revsine, C., Roe, A.W., Sabes, P.N., Saunders, R., Scherberger, H., Schmid, M.C., Schultz, W., Seidemann, E., Senova, Y-.S., Shadlen, M.N., Siu, C., Smith, Y., Solomon, S.S., Sommer, M.A., Spudich, J.L., Stauffer, W.R., Takada, M., Tang, S., Thiele, A., Treue, S., Vanduffel, W., Vogels, R., Whitmire, M.P., Wichmann, T., Wurtz, R.H., Xu, H., Yazdan-Shahmorad, A., Shenoy, K., DiCarlo, J.
+}{
+    % Option 2: Clean, space-saving truncation highlighting your contribution
+    [49 middle authors], \underline{Egger, S.W.}, ... DiCarlo, J.
+} , Platt, M.L. (2020). “An open resource for non-human primate optogenetics.”  Neuron 108. \url{http://doi.org/10.1016/j.neuron.2020.09.027} 
+    
+    \item \underline{Egger, S.W.}*, Le, N.M.*, and Jazayeri, M. (2020). “A neural circuit model for human sensorimotor timing.” Nature Communications 11, 3933. \url{http://doi.org/10.1038/s41467-020-16999-8} 
+    
+    \item \underline{Egger, S.W.}, Remington, E.D., Chung, C-.J., and Jazayeri, M. (2019). “Internal models of sensorimotor integration regulate cortical dynamics.” Nature Neuroscience 22. \url{https://doi.org/10.1038/s41593-019-0500-6} 
+    
+    \item Remington, E.D*, \underline{Egger, S.W.}*, Narain, D., Wang, J., Jazayeri, M. (2018). “A dynamical systems perspective on flexible motor timing.” Trends In Cognitive Sciences. \url{http://doi.org/10.1016/j.tics.2018.07.010} 
+    
+    \item \underline{Egger, S.W.} and Jazayeri, M. (2018). “A nonlinear updating algorithm captures suboptimal inference in the presence of signal-dependent noise.” Scientific Reports 8(1). \url{https://doi.org/10.1038/s41598-018-30722-0} 
+    
+    \item \underline{Egger, S.W.} and Britten, K.H. (2013). “Linking sensory neurons to visually guided behavior: relating MST activity to steering in a virtual environment.” Visual Neuroscience 30(5-6):315-30. \url{https://doi.org/10.1017/S0952523813000412} 
+    
+    \item \underline{Egger, S.W.}, Engelhardt, H.R., and Britten, K.H. (2010). “Monkey Steering Responses Reveal Rapid Visual-Motor Feedback.” PLoS ONE 5(8): e11975. \url{https://doi.org/10.1371/journal.pone.0011975} 
+    \end{cvpublications}
+    
+    \subsection*{Non-Reviewed Articles}
+    \begin{cvpublications}
+    \item \underline{Egger, S.W.}, Keemink, S., Goldman, M.S., and Britten K.H. (2024). “Context-dependence of deterministic and nondeterministic contributions to closed-loop steering control.” bioRxiv, 2024.07.26.605325. \url{https://doi.org/10.1101/2024.07.26.605325}. 
+    
+    \item Imani, E., Hashemi, A., Radkani, S., \underline{Egger, S. W.}, and Goudarzi, M. M. (2023). “The predictive power of intrinsic timescale during the perceptual decision-making process across the mouse brain.” bioRxiv, 2023.01.01.522410. \url{https://doi.org/10.1101/2023.01.01.522410}. 
+    \end{cvpublications}
+    
+    \begin{masteronly}
+    \subsection*{Conference papers}
+    \begin{cvpublications}
+    \item \underline{Egger, S.W.} and Lisberger, S.G. (2020). “Contribution of sensory-motor gain to signal and noise in motor control.” COSYNE Abstr. \#84
+
+    \item \underline{Egger, S.W.}, Le, N., and Jazayeri, M. (2019). “A neurally inspired circuit model for human sensorimotor timing.” COSYNE Abstr. \#313 
+
+    \item \underline{Egger, S.W.}, Remington, E.D., Chang, C.-J., and Jazayeri, M. (2018). “Internal models of sensorimotor integration regulate cortical dynamics.” COSYNE Abstr. \#451 
+    
+    \item \underline{Egger, S.W.}, Remington, E.D., Chang, C.-J., and Jazayeri, M. (2017). “Internal models of sensorimotor integration regulate cortical dynamics.” Advances in Motor Learning and Motor Control. Washington D.C.
+    
+    \item \underline{Egger, S.W.}, Chang, C. -J., and Jazayeri, M. (2017). “Cortical neurons regulate dynamics to integrate sensory input into motor plans.” COSYNE Abstr. \#388.
+    
+    \item \underline{Egger, S.W.} and Jazayeri, M. (2016)  Humans implement nonlinear computations to achieve near optimality in the face of scalar variability. \#35.28. Journal of Vision September 2016, Vol.16, 583. \url{doi:10.1167/16.12.583}. 
+    
+    \item \underline{Egger, S.W.}, C. Hansen, and K.H. Britten (2008). “Comparison of response dynamics in areas MT, MST, and VIP.” COSYNE Abstr. \#278 
+    \end{cvpublications}
+    
+	\subsection*{Published datasets and code}
+    \begin{cvpublications}
+	\item \underline{Egger, S.W.} and Lisberger, S. G.  (2022). “Neural structure of a sensory decoder for motor control [Data set].” \url{https://doi.org/10.5281/zenodo.5889167}.
+	
+	\item \underline{Egger, S.W.} and Lisberger, S. G.  (2022). “Neural structure of a sensory decoder for motor control [Analysis code].” \url{https://doi.org/10.5281/zenodo.5941607}.
+	
+	\item \underline{Egger, S.W.}, Le, N.M., and Jazayeri, M. (2020). “A neural circuit model for human sensorimotor timing [Analysis code].” \url{https://github.com/jazlab/SE_NL_MJ_2020.git}.
+    \end{cvpublications}
+    
+    \subsection*{Accepted abstracts}
+    \begin{cvpublications}
+	\item \underline{Egger, S.W.} and Lisberger, S.G. (2024). “Structured sensory inputs drive frontal cortical computation of flexible motor policies.” PSTR225.06. Neuroscience Meeting Planner. Society for Neuroscience 2024. Online.
+	
+	\item \underline{Egger, S.W.}, Behling, S., BoWell, B., and Lisberger, S.G. (2023). “Sensory reliability and task engagement interact nonlinearly to drive predictive sensory-motor behavior.” PSTR215.03. Neuroscience Meeting Planner. Society for Neuroscience 2023. Online.
+	
+	\item \underline{Egger, S.W.} and Lisberger, S.G. (2022). “Frontal cortical neurons form a distributed basis for the top-down control of sensory-motor function.” Poster No. P471.04. Neuroscience Meeting Planner. Society for Neuroscience 2022. Online.
+	
+	\item \underline{Egger, S.W.} and Lisberger, S.G. (2021). “Responses of frontal cortical neurons to changes in stimulus reliability.” Poster No. P491.14. Neuroscience Meeting Planner. Virtual conference. Society for Neuroscience 2021. Online.
+	
+	\item \underline{Egger, S.W.}, Le, N., and Jazayeri, M. (2018). “On the capacity of recurrent inhibition models for Bayesian updating and control of behavior.” Poster No. 427.14/JJJ37. Neuroscience Meeting Planner. San Diego, CA: Society for Neuroscience 2018. Online.
+	
+	\item \underline{Egger, S.W.}, Chang, C. -J., and Jazayeri, M. (2017). “Predictive coding of temporal events through regulation of cortical dynamics.” Poster No. 407.23 / LL24. Neuroscience Meeting Planner. Washington D.C.: Society for Neuroscience 2017. Online.
+	
+	\item \underline{Egger, S.W.}, Chang, C. -J., and Jazayeri, M. (2015). “Response of neurons in the medial prefrontal cortex during a time interval integration task.” Poster No. 601.09/ L31. Neuroscience Meeting Planner. Chicago, IL: Society for Neuroscience 2015. Online.
+	
+	\item \underline{Egger, S.W.} and Jazayeri, M (2014). “Integration of short-term and long-term temporal information in interval timing.” Poster No. 556.06/TT50. Neuroscience Meeting Planner. Washington D.C.: Society for Neuroscience 2014. Online.
+	
+	\item Wang, J., \underline{Egger, S.W.}, Remington, E.D. and Jazayeri, M. (2014). “Behavioral training for oculomotor tasks in head-free non-human primates.” Poster No. 625.04/DD31. Neuroscience Meeting Planner. Washington D.C.: Society for Neuroscience 2014. Online.
+	
+	\item Li, X., \underline{Egger, S.W.}, and Britten, K.H. (2014). “The role of MST in visual-motor processing for navigation.” Poster No. 821.09/GG32. Neuroscience Meeting Planner. Washington D.C.: Society for Neuroscience 2014. Online.
+	
+	\item Vieira, F., \underline{Egger, S.W.}, and Britten, K.H. (2014). “Response decay kinetics in areas MT, MST, and VIP on the motion pathway in macaques.” Poster No. 236.03/Z5. Neuroscience Meeting Planner. Washington D.C.: Society for Neuroscience 2014. Online.
+	
+	\item \underline{Egger, S.W.} and Britten, K. H. (2013). “Tuning of MST neurons during active steering.” Poster No. 263.02/QQ8. Neuroscience Meeting Planner. San Diego, CA: Society for Neuroscience 2013. Online.
+	
+	\item \underline{Egger, S.W.} and K.H. Britten (2010). “Monkey steering behavior in a virtual environment reveals dynamic cue weights.” Poster No. 777.5/JJ1. Neuroscience Meeting Planner. San Diego, CA: Society for Neuroscience. Online.
+	
+	\item \underline{Egger, S.W.} and K.H. Britten (2006). “Visual cues affecting steering responses in humans.” Poster No. 641.15/P11. Neuroscience Meeting Planner. Atlanta, GA: Society for Neuroscience 2006. Online.
+    \end{cvpublications}
+	\end{masteronly}
+    
+
+%------------------------
+% Grants Section
+\section*{GRANTS}
+    \subsection*{External Grants}
+    \begin{subs}
+\begin{masteronly}
+        \subsubsection*{Funded}
+\end{masteronly}
+        \begin{subs}
+            Yushan Young Fellow
+            Funding Agency: Ministry of Education, Taiwan \\
+            Coverage Period: 2026-2031 \\              
+        \end{subs} 
+        
+        \begin{masteronly}           
+        \subsubsection*{Pending}
+        \begin{subs}
+            Proposal Title: Application of dynamical systems approaches and analyses to neural systems for precision health\\
+            Funding Agency:TEEP/MOE\\
+            Role Status: PI\\
+%            Percentage of Attributed Effort: \\
+%            Total direct costs and annual budget:
+%        \subsubsection*{Not Funded (Optional but recommended)}
+%            Proposal Title:\\
+%            Funding Agency:\\
+%            Role Status: \\
+%            Percentage of Attributed Effort: 
+		\end{subs}
+		\end{masteronly}
+    \end{subs}
+    \subsection*{Internal Grants}
+    \begin{subs}
+\begin{masteronly}
+        \subsubsection*{Funded}  
+\end{masteronly}
+        \begin{subs}     
+			New Faculty Subsidy \\
+            Funding Agency: Taipei Medical University \\
+            Role Status: PI \\
+            Coverage Period:2026-2027
+        \end{subs}
+        
+        \begin{masteronly}
+        \subsubsection*{Pending}
+        \begin{subs}
+            Proposal Title:Patterned Stimulation for optimized control of neural dynamics\\
+            Funding Agency:TMU\\
+            Role Status: PI\\
+%            Percentage of Attributed Effort: \\
+%            Total direct costs and annual budget:
+%        \subsubsection*{Not Funded (Optional but recommended)}
+%            Proposal Title:\\
+%            Funding Agency:\\
+%            Role Status: \\
+%            Percentage of Attributed Effort: 
+		\end{subs}
+		\end{masteronly}
+    \end{subs}
+
+%------------------------
+% Honors and awards
+\section*{HONORS AND AWARDS}
+	Yushan Young Fellow (2026-2031)\\
+	
+%------------------------
+% Recent presentations
+\section*{INVITED PRESENTATIONS}
+\begin{cvpublications}
+\item “The neural circuit basis of flexible action polices." Taiwan-Japan Neuroscience Exchange Conference. Institute of Biomedical Sciences, Academia Sinica, Taipei, Taiwan. 2026 
+
+\item “The neural circuit basis of flexible action polices." Taiwan Society for Neuroscience, Taipei, Taiwan. 2026 
+
+\item “The neural circuit basis of flexible action policies." Moon-Shan Biomedical Research Forum, Taipei Medical University, Taipei, Taiwan. 2026 
+
+\item “The neural circuit basis of flexible action policies." RIKEN Center for Brain Science, Wako-shi, Japan. 2025	
+
+\begin{masteronly}
+\item “The neural circuit basis of flexible action policies." University of Coimbra, Coimbra, Portugal. 2024	
+\end{masteronly}
+
+\item “Control of dynamic activity across neural representations.” New York University, New York, NY. 2023	
+
+\item “Control of dynamic activity across neural representations.” University of Pittsburgh, Pittsburgh, PA. 2023	
+
+\item “Neural structure of a sensory-motor decoder for motor control.” University of Western Ontario, London, ON, CA. 2022	
+
+\begin{masteronly}
+\item “Internal models of sensorimotor integration regulate cortical dynamics.” New York University Computational Neuroscience Lab Meeting, New York, NY. 2021	
+\end{masteronly}
+
+\item “Sensory decoding is a major contributor to variation in motor behavior.” Neuromatch 2.0. \url{https://www.crowdcast.io/e/neuromatch2/49}. 2020
+
+\item “Internal models of sensorimotor integration regulate cortical dynamics.” Simons Collaboration on the Global Brain Boston-Area Postdoc Meeting. Boston, MA. 2019
+
+\begin{masteronly}
+\item “Internal models of sensorimotor integration regulate cortical dynamics.” Computational Neuroscience. Seattle, WA. 2018
+
+\item “Internal models of sensorimotor integration regulate cortical dynamics.” Advances in Motor Learning and Motor Control. Washington D.C. 2017
+\end{masteronly}
+
+\item “Predictive computations to coordinate motor plans with isochronous input.” Neural Entrainment and Rhythm Dynamics. Boston, MA. 2017
+
+\begin{masteronly}
+\item “Humans implement nonlinear computations to achieve near optimality in the face of scalar variability.” Vision Sciences Society Annual Meeting. St. Pete Beach, FL. 2016
+\end{masteronly}
+
+\end{cvpublications}
+
+%------------------------
+% Teaching and Advising Section
+\section*{TEACHING AND ADVISING}
+%    \subsection*{Courses}
+%        Course Title:\\
+%        Term and Year Taught:\\
+%        Number of Students:\\
+%        Additional Course Information:
+
+    \subsection*{Guest and Interdisciplinary Lectures}
+    \begin{subs}
+    	
+    	\subsubsection*{Taipei Medical University}
+    	\begin{subs}
+        	\textsl{Neuroscience from Bench to Bed Side Studies (3195E007) -- 醫科學所博 (D19)}\\
+			\textsl{Fall 2026}
+			\begin{itemize}
+			    \item ``Neural Systems and the Consequences of their Dysfunction''
+				\item ``Computation with Neural Circuits''
+			\end{itemize}
+			% Number of Students:
+			% Additional Course Information:
+
+			\vspace{0.8em} % Controlled, professional gap between courses
+
+			\noindent
+			\textsl{Research Design (3425E001) -- 國際學程博 (D42)}\\
+			\textsl{Fall 2026}
+			\begin{itemize}
+			    \item ``Bayesian Analysis of Behavior''
+			\end{itemize}
+			% Number of Students:
+			% Additional Course Information:
+		
+			\begin{masteronly}
+
+			\vspace{0.8em} % Controlled, professional gap between courses
+			
+			\noindent
+			\textsl{專題討論 (A0140001F) -- 醫學碩共同整合 (ZM01)}\\
+			\textsl{Fall 2026}
+			\begin{itemize}
+			    \item ``The Neural Circuit Basis of Flexible Action Policies''
+			    \item Logged as Co-Teacher for home department tracking.
+			\end{itemize}
+			% Number of Students:
+			% Additional Course Information:
+	
+			\vspace{0.8em} % Controlled, professional gap between courses
+
+			\noindent
+			\textsl{[博士班] 專題討論+ (A015E001-2, 醫學博共同整合 (ZD01)} \\
+			\textsl{Spring 2025 - Fall 2026}
+			\begin{itemize}
+			    \item Logged as Co-Teacher for attending/panel evaluation duties.
+			\end{itemize}
+			% Number of Students:
+			% Additional Course Information:
+			
+			\vspace{0.8em} % Controlled, professional gap between courses
+
+			\noindent	
+			\textsl{Seminar (A015E001-2) -- 醫學博共同整合 (ZD01)} \\
+			\textsl{Spring 2025 - Fall 2026}
+			\begin{itemize}
+			    \item Logged as Co-Teacher for attending/panel evaluation duties.
+			\end{itemize}
+			% Number of Students:
+			% Additional Course Information:
+			
+			\vspace{0.8em} % Controlled, professional gap between courses
+			
+			\noindent
+			\textsl{Moon-Shan biomedical research forum (A013E002) -- 醫學研共同整合 (ZR01)}\\
+			\textsl{Spring 2025}
+			\begin{itemize}
+			    \item Logged as Co-Teacher for attending/panel evaluation duties.
+			\end{itemize}
+			% Number of Students:
+			% Additional Course Information:
+			\end{masteronly}
+		\end{subs}
+		
+		\subsubsection*{Massachusetts Institute of Technology (MIT)}
+		\begin{subs}
+			\textsl{Independent Activities Period (IAP) Course -- Brain and Cognitive Sciences Computational Tutorial Series RES.9-008}
+			\textsl{Jan 2016}
+			\begin{itemize}
+			    \item ``Dynamical Systems in Neuroscience''
+			    \item \url{https://www.youtube.com/watch?v=oz4l7gj0AjY}
+			\end{itemize}		
+		\end{subs}
+			
+		\subsection*{Prior Graduate Teaching Assistantships}
+		\begin{subs}
+			\textbf{University of California, Davis} \\
+			\textsl{Neurobiology, Physiology and Behavior} \hfill
+			\begin{itemize}
+			    \item \textsl{NPB 14: Illusions} -- (2009-2012)
+			    \item \textsl{NPB 100: Neurobiology} -- (Fall, 2010-2011) Coordinated small-group seminar discussions.
+			\end{itemize}
+		\end{subs}
+			
+	\end{subs}
+	
+	\subsection*{Supervision of Graduate Students}
+    \begin{itemize}[nosep, leftmargin=*]
+        \item \textbf{Himanshi Mulchandani} (Doctoral Candidate) \hfill 2026--present
+        \item \textbf{Shikha Singh} (Doctoral Candidate) \hfill 2026--present
+        \item \textbf{林昕葦 Hsin Wei Lin} (Master's Candidate) \hfill 2026--present
+    \end{itemize}
+
+    \subsection*{Supervision of Undergraduate Students}
+    \begin{itemize}[nosep, leftmargin=*]
+        \item \textbf{劉宇婷 Bonnie Liu} \hfill 2026--present
+        \item \textbf{黃俐諺 Ian Huang} \hfill 2026--present
+    \end{itemize}
+
+	\subsection*{Ad-Hoc Mentorship}
+	\begin{itemize}[nosep, leftmargin=*]
+    	\item \textbf{Nhat Le} (now at Meta Reality Labs) \hfill 2014--2017
+		\begin{masteronly}
+    	\item \textbf{Chia-Jung Chang} (now at Amazon) \hfill 2014--2017
+    	\item \textbf{Darlene Archer} \hfill 2009--2013
+    	\item \textbf{Gerald Broussard}  (now Postdoctoral Research Associate at Princeton) \hfill 2011--2012
+    	\item \textbf{Sander Keemink} (now Assistant Professor at Radboud University) \hfill 2010--2011
+		\end{masteronly}
+	\end{itemize}
+
+%------------------------
+% Service and Professional Development Section
+\section*{SERVICE \& PROFESSIONAL DEVELOPMENT}
+    \subsection*{Institutional Service}
+    \begin{subs}
+        \subsubsection*{Department Service} 
+			Diversity, Equity and Inclusion Committee, Department of Neurobiology, Duke University; 2021-2025 (Chair 2022-2023) \\	
+\begin{masteronly}		
+			UC Davis Neuroscience Graduate Group Student Sponsored Seminar Series: Host; 2010, 2011 \\
+			UC Davis Brain Awareness Week: High School Outreach Volunteer; 2008, 2009, 2010 \\
+			TA Union Representative, Neuroscience graduate group, UC Davis; 2008-2013 \\
+            Neuroscience Retreat Committee, Neuroscience graduate group, UC Davis; 2006-2007 \\
+\end{masteronly}
+
+%        \subsubsection*{College Service}
+%            \lipsum[1][5-8]
+%        \subsubsection*{University Service}
+%            \lipsum[1][5-8]
+    \end{subs}
+    \subsection*{Service to the Discipline and Profession}
+    \begin{subs}
+    	\subsubsection*{Ad hoc manuscript reviewing}
+        	\textit{Nature Communications} (2023)\\
+        	\textit{Journal of Neuroscience} (2020)\\
+		\subsubsection*{Conference Program Committee \& Reviewing}
+        	Reviewer, Computational and Systems Neuroscience annual meeting (2019,2020)\\
+     \end{subs}
+%    \subsection*{Service to the Community and Public}
+%        \lipsum[1][3-9]
+%    \subsection*{Professional Development}
+%    \lipsum[1][3-9]
+
+% End document
+\end{document}
