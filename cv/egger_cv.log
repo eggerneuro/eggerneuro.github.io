@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.14159265-2.6-0.999991 (TeX Live 2019/Debian) (preloaded format=xelatex 2026.4.16)  6 NOV 2026 12:44
+This is XeTeX, Version 3.14159265-2.6-0.999991 (TeX Live 2019/Debian) (preloaded format=xelatex 2026.4.16)  3 DEC 2026 09:27
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -532,17 +532,12 @@ Underfull \hbox (badness 10000) in paragraph at lines 97--101
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 102--106
+Underfull \hbox (badness 10000) in paragraph at lines 102--107
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 107--112
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 113--118
+Underfull \hbox (badness 10000) in paragraph at lines 108--113
 
  []
 
@@ -550,18 +545,25 @@ Including 'masteronly' comment.
 \openout3 = `comment.cut'.
 
  Straight input of comment.cut. (./comment.cut)
-Underfull \hbox (badness 10000) in paragraph at lines 1--128
+Underfull \hbox (badness 10000) in paragraph at lines 1--123
 
  []
 
 LaTeX Font Info:    External font `cmex7' loaded for size
-(Font)              <6> on input line 132.
+(Font)              <6> on input line 127.
 LaTeX Font Info:    External font `cmex7' loaded for size
-(Font)              <5> on input line 132.
+(Font)              <5> on input line 127.
 
 Package xeCJK Warning: Unknown CJK family `\CJKttdefault' is being ignored.
 (xeCJK)                
 (xeCJK)                Try to use `\setCJKmonofont[...]{...}' to define it.
+
+
+Overfull \hbox (1.59743pt too wide) in paragraph at lines 139--140
+\TU/lmr/m/n/9 gration regulate cortical dynamics.\TU/NotoSansCJKTC(0)/m/n/9 ”| 
+\TU/lmr/m/n/9 Nature Neuroscience 22. []$[][][][][] [] [] [] [][][] [] [][][] [
+] [][] [] [][][][] [] [][][][][][][][][][][][][][][][][][][][]$[] 
+ []
 
 (/usr/share/texlive/texmf-dist/tex/generic/stringenc/se-ascii-print.def
 File: se-ascii-print.def 2019/11/29 v1.12 stringenc: Printable ASCII characters
@@ -570,14 +572,7 @@ File: se-ascii-print.def 2019/11/29 v1.12 stringenc: Printable ASCII characters
 [1
 
 ]
-Overfull \hbox (1.59743pt too wide) in paragraph at lines 144--145
-\TU/lmr/m/n/9 gration regulate cortical dynamics.\TU/NotoSansCJKTC(0)/m/n/9 ”| 
-\TU/lmr/m/n/9 Nature Neuroscience 22. []$[][][][][] [] [] [] [][][] [] [][][] [
-] [][] [] [][][][] [] [][][][][][][][][][][][][][][][][][][][]$[] 
- []
-
-
-Overfull \hbox (1.85843pt too wide) in paragraph at lines 148--149
+Overfull \hbox (1.85843pt too wide) in paragraph at lines 143--144
 \TU/lmr/m/n/9 presence of signal-dependent noise.\TU/NotoSansCJKTC(0)/m/n/9 ”| 
 \TU/lmr/m/n/9 Scientific Reports 8(1). []$[][][][][] [] [] [] [][][] [] [][][] 
 [] [][] [] [][][][] [] [][][][][][][][][][][][][][][][][][][][][]$[] 
@@ -592,7 +587,7 @@ Including 'masteronly' comment.
 
  Straight input of comment.cut.
 (./comment.cut)
-Underfull \hbox (badness 10000) in paragraph at lines 231--234
+Underfull \hbox (badness 10000) in paragraph at lines 226--230
 
  []
 
@@ -604,11 +599,11 @@ Underfull \hbox (badness 10000) in paragraph at lines 3--13
 
  []
 
-[3]) Including 'masteronly' comment.
+) Including 'masteronly' comment.
 \openout3 = `comment.cut'.
 
- Straight input of comment.cut.
-(./comment.cut) Including 'masteronly' comment.
+ Straight input of comment.cut. (./comment.cut) [3] Including 'masteronly' comm
+ent.
 \openout3 = `comment.cut'.
 
  Straight input of comment.cut.
@@ -618,7 +613,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 3--13
  []
 
 )
-Underfull \hbox (badness 10000) in paragraph at lines 284--285
+Underfull \hbox (badness 10000) in paragraph at lines 280--281
 
  []
 
@@ -640,7 +635,7 @@ Including 'masteronly' comment.
  Straight input of comment.cut. (./comment.cut)
 
 LaTeX Font Warning: Font shape `TU/NotoSansCJKTC(0)/m/sl' undefined
-(Font)              using `TU/NotoSansCJKTC(0)/m/n' instead on input line 344.
+(Font)              using `TU/NotoSansCJKTC(0)/m/n' instead on input line 340.
 
 [4] Including 'masteronly' comment.
 \openout3 = `comment.cut'.
@@ -655,33 +650,33 @@ LaTeX Font Warning: Font shape `TU/NotoSansCJKTC(0)/m/sl' undefined
 
  Straight input of comment.cut.
 (./comment.cut)
-Underfull \hbox (badness 10000) in paragraph at lines 465--472
+Underfull \hbox (badness 10000) in paragraph at lines 461--468
 
  []
 
 [5]
-Underfull \hbox (badness 10000) in paragraph at lines 481--483
+Underfull \hbox (badness 10000) in paragraph at lines 477--479
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 484--485
+Underfull \hbox (badness 10000) in paragraph at lines 480--481
 
  []
 
-Package atveryend Info: Empty hook `BeforeClearDocument' on input line 492.
+Package atveryend Info: Empty hook `BeforeClearDocument' on input line 488.
 [6]
-Package atveryend Info: Empty hook `AfterLastShipout' on input line 492.
+Package atveryend Info: Empty hook `AfterLastShipout' on input line 488.
  (./egger_cv.aux)
-Package atveryend Info: Empty hook `AtVeryEndDocument' on input line 492.
-Package atveryend Info: Executing hook `AtEndAfterFileList' on input line 492.
+Package atveryend Info: Empty hook `AtVeryEndDocument' on input line 488.
+Package atveryend Info: Executing hook `AtEndAfterFileList' on input line 488.
 Package rerunfilecheck Info: File `egger_cv.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
 
 
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
-Package atveryend Info: Empty hook `AtVeryVeryEnd' on input line 492.
+Package atveryend Info: Empty hook `AtVeryVeryEnd' on input line 488.
  ) 
 Here is how much of TeX's memory you used:
  13231 strings out of 479819
@@ -690,6 +685,6 @@ Here is how much of TeX's memory you used:
  30176 multiletter control sequences out of 15000+600000
  535125 words of font info for 52 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 43i,4n,68p,1233b,570s stack positions out of 5000i,500n,10000p,200000b,80000s
+ 43i,4n,68p,1233b,576s stack positions out of 5000i,500n,10000p,200000b,80000s
 
 Output written on egger_cv.pdf (6 pages).
